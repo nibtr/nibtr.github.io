@@ -9,6 +9,7 @@ npm ci
 npm run dev        # local dev server
 npm run build      # static output in dist/
 ./new_post.sh "Post title"   # new draft in src/content/posts
+./new_project.sh "Project title" [repo-url]   # new project in src/content/projects
 ```
 
 Pushing to `main` deploys to GitHub Pages (`.github/workflows/astro.yml`).
