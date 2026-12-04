@@ -266,3 +266,7 @@ More sample programs live in
 ## License
 
 See [LICENSE](https://github.com/nibtr/gox/blob/main/LICENSE) for more information.
+
+## Note
+
+The VM version of the interpreter will be written in Rust, I hope.
