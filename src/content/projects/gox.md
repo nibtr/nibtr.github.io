@@ -8,7 +8,7 @@ repo = "https://github.com/nibtr/gox"
 
 gox is a simple tree-walk interpreter written in Go.
 
-The project is inspired by the book *Crafting Interpreters* but
+The project is inspired by the book _Crafting Interpreters_ but
 with my own implementation to learn Go and understand how programming
 languages work internally.
 
@@ -176,7 +176,7 @@ source -> lexer -> tokens -> parser -> AST -> resolver -> interpreter
 
 ### Why a resolver?
 
-Without it, closures can see variables declared *after* them. Take this:
+Without it, closures can see variables declared _after_ them. Take this:
 
 ```js
 var a = "global";
@@ -259,14 +259,8 @@ More sample programs live in
 ## What's missing
 
 - `print` is a statement, not a function (yet)
-- No class initializers or inheritance
 - No modulo operator, and `+` won't mix strings with numbers
-- No standard library besides `clock()`
 
 ## License
 
 See [LICENSE](https://github.com/nibtr/gox/blob/main/LICENSE) for more information.
-
-## Note
-
-The VM version of the interpreter will be written in Rust, I hope.
